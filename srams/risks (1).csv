@@ -1,0 +1,25 @@
+"Risk Score",Priority,Asset,Date
+16,High,"Student Records DB",2026-05-23
+6,Medium,"Student Records DB",2026-05-23
+9,Medium,"Student Records DB",2026-05-24
+25,Critical,"Student Records DB",2024-01-15
+20,Critical,"Student Records DB",2024-02-10
+12,High,"Student Records DB",2024-03-05
+12,High,"Student Records DB",2026-05-25
+20,Critical,"Library PCs (200 units)",2024-01-20
+6,Medium,"Library PCs (200 units)",2024-02-15
+16,High,"Moodle LMS",2026-05-24
+20,Critical,"Moodle LMS",2024-01-10
+20,Critical,"Moodle LMS",2024-02-20
+12,High,"Moodle LMS",2024-03-12
+12,High,"Campus Backbone Switch",2024-01-05
+10,Medium,"Campus Backbone Switch",2024-02-28
+12,High,"IT Staff (8 persons)",2024-01-25
+16,High,"Core Router",2024-02-01
+25,Critical,"Student Laptops (500 units)",2024-02-14
+12,High,"Email Server",2024-03-01
+15,High,"Biometric Access System",2024-03-10
+8,Medium,"Research Database",2024-03-15
+16,High,"WiFi Controllers",2024-03-20
+20,Critical,"Finance System (ERP)",2024-04-01
+9,Medium,"Security Guards (12 persons)",2024-04-05
